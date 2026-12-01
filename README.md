@@ -34,6 +34,7 @@ On mobile or narrow viewports, side notes collapse inline below their associated
 ## Building
 
 ```bash
+mise install   # Node and pnpm versions are pinned in mise.toml
 pnpm install
 pnpm run build
 ```
@@ -48,4 +49,4 @@ The `%%> ... %%` side note syntax and the concept of margin notes in Obsidian we
 
 ## License
 
-MIT
+[MIT](LICENSE)
